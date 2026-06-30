@@ -1,0 +1,12 @@
+{
+  "name": "my-first-project",
+  "version": "1.0.0",
+  "description": "My first project with Claude Code",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
