@@ -48,3 +48,19 @@ if (power(5, 0) === 1) {
 } else {
   console.log("✗ power test failed");
 }
+
+// Validation tests
+try { add("a", 1); console.log("✗ add validation failed"); }
+catch (e) { console.log(e instanceof TypeError ? "✓ add throws TypeError for non-number" : "✗ add threw wrong error"); }
+
+try { subtract(null, 1); console.log("✗ subtract validation failed"); }
+catch (e) { console.log(e instanceof TypeError ? "✓ subtract throws TypeError for non-number" : "✗ subtract threw wrong error"); }
+
+try { multiply(undefined, 2); console.log("✗ multiply validation failed"); }
+catch (e) { console.log(e instanceof TypeError ? "✓ multiply throws TypeError for non-number" : "✗ multiply threw wrong error"); }
+
+try { divide("x", 2); console.log("✗ divide validation failed"); }
+catch (e) { console.log(e instanceof TypeError ? "✓ divide throws TypeError for non-number" : "✗ divide threw wrong error"); }
+
+try { power(2, "y"); console.log("✗ power validation failed"); }
+catch (e) { console.log(e instanceof TypeError ? "✓ power throws TypeError for non-number" : "✗ power threw wrong error"); }

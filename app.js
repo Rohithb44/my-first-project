@@ -1,16 +1,28 @@
+function validateNumbers(...args) {
+  args.forEach((arg, i) => {
+    if (typeof arg !== 'number' || isNaN(arg)) {
+      throw new TypeError(`Argument ${i + 1} must be a number, got ${typeof arg}`);
+    }
+  });
+}
+
 function add(a, b) {
+  validateNumbers(a, b);
   return a + b;
 }
 
 function subtract(a, b) {
+  validateNumbers(a, b);
   return a - b;
 }
 
 function multiply(a, b) {
+  validateNumbers(a, b);
   return a * b;
 }
 
 function divide(a, b) {
+  validateNumbers(a, b);
   if (b === 0) {
     return "Cannot divide by zero";
   }
@@ -18,6 +30,7 @@ function divide(a, b) {
 }
 
 function power(x, y) {
+  validateNumbers(x, y);
   return Math.pow(x, y);
 }
 
