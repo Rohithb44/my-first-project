@@ -1,4 +1,4 @@
-const { add, subtract, multiply, divide } = require('./app.js');
+const { add, subtract, multiply, divide, power } = require('./app.js');
 
 console.log("Testing calculator functions...");
 
@@ -28,4 +28,23 @@ if (divide(20, 4) === 5) {
   console.log("✓ divide(20, 4) = 5");
 } else {
   console.log("✗ divide test failed");
+}
+
+// Test power
+if (power(2, 10) === 1024) {
+  console.log("✓ power(2, 10) = 1024");
+} else {
+  console.log("✗ power test failed");
+}
+
+if (power(3, 3) === 27) {
+  console.log("✓ power(3, 3) = 27");
+} else {
+  console.log("✗ power test failed");
+}
+
+if (power(5, 0) === 1) {
+  console.log("✓ power(5, 0) = 1");
+} else {
+  console.log("✗ power test failed");
 }
